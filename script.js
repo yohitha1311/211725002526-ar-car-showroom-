@@ -1,11 +1,19 @@
 const picker = document.getElementById('carSelect');
 const viewer = document.getElementById('carModel');
 
+const cars = {
+  'sport-car.glb': 'Sport Coupe',
+  'hatchback.glb': 'City Hatchback',
+  'honda-civic.glb': 'Honda Civic'
+};
+
 picker.addEventListener('change', () => {
-    viewer.src = 'models/' + picker.value;
+  const selectedCar = picker.value;
+
+  viewer.src = 'models/' + selectedCar;
+  viewer.alt = '3D model of ' + cars[selectedCar];
+
+  console.log('Selected Car:', cars[selectedCar]);
 });
 
-// Honda Civic model support
-picker.addEventListener('change', () => {
-    console.log('Selected car:', picker.value);
-});
+console.log('AR Car Showroom Loaded Successfully!');
