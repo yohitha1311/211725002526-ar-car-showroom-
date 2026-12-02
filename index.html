@@ -1,19 +1,64 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AR Car Showroom</title><link rel="stylesheet" href="style.css">
-  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>AR Car Showroom</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script type="module"
+    src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js">
+  </script>
 </head>
+
 <body>
-  <header><h1>🚘 AR Car Showroom</h1><p>Choose a car, explore it in 3D, or view it in your space.</p></header>
+
+  <header>
+    <h1>🚘 AR Car Showroom</h1>
+    <p>Choose a car, explore it in 3D, or view it in your space.</p>
+  </header>
+
   <main>
-    <label for="carSelect">Select a car</label>
-    <select id="carSelect"><option value="sport-car.glb">Sport Coupe</option><option value="hatchback.glb">City Hatchback</option><option value="honda-civic.glb">Honda Civic</option></select>
-    <model-viewer id="carModel" src="models/sport-car.glb" alt="3D model of a Honda Civic sedan" camera-controls auto-rotate shadow-intensity="1" ar ar-modes="webxr scene-viewer quick-look" environment-image="neutral">
-      <button slot="ar-button" id="arButton">View in your space (AR)</button>
+
+    <label for="carSelect">Select Your Car</label>
+
+    <select id="carSelect">
+      <option value="sport-car.glb">Sport Coupe</option>
+      <option value="hatchback.glb">City Hatchback</option>
+      <option value="honda-civic.glb">Honda Civic</option>
+    </select>
+
+    <model-viewer
+      id="carModel"
+      src="models/sport-car.glb"
+      alt="3D Car Model"
+      camera-controls
+      auto-rotate
+      shadow-intensity="1"
+      ar
+      ar-modes="webxr scene-viewer quick-look"
+      environment-image="neutral">
+
+      <button slot="ar-button" id="arButton">
+        View in your space (AR)
+      </button>
+
     </model-viewer>
-    <p class="hint">On a supported phone, tap “View in your space (AR)”. AR availability depends on your device and browser.</p>
+
+    <p class="hint">
+      Select your favourite car and explore it in 3D.
+      On supported phones, use AR to view it in your space.
+    </p>
+
   </main>
-  <footer>Student project · AR Car Showroom</footer><script src="script.js"></script>
-</body></html>
+
+  <footer>
+    Student Project · AR Car Showroom
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
